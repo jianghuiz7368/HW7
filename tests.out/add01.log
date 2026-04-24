@@ -1,0 +1,13 @@
+==61206== Memcheck, a memory error detector
+==61206== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==61206== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==61206== Command: ./bin/add01
+==61206== 
+==61206== 
+==61206== HEAP SUMMARY:
+==61206==     in use at exit: 0 bytes in 0 blocks
+==61206==   total heap usage: 3 allocs, 3 frees, 180 bytes allocated
+==61206== 
+==61206== All heap blocks were freed -- no leaks are possible
+==61206== 
+==61206== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
