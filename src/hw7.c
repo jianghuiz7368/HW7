@@ -2,6 +2,7 @@
 //ID: 116588223
 
 
+
 #include "hw7.h"
 
 bst_sf* insert_bst_sf(matrix_sf *mat, bst_sf *root) {
@@ -280,7 +281,7 @@ matrix_sf* evaluate_expr_sf(char name, char *expr, bst_sf *root) {
 }
 
 matrix_sf *execute_script_sf(char *filename) {
-    
+
     FILE *file = fopen(filename, "r");
     if(file == NULL) return NULL;
 
