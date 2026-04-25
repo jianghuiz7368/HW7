@@ -301,6 +301,7 @@ matrix_sf *execute_script_sf(char *filename) {
     fseek(file, 0, SEEK_SET);
 
     // process lines
+    
     int current_line = 0;
     while(getline(&line, &max_line_size, file) != -1) {
         current_line++;
