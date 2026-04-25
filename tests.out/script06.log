@@ -1,14 +1,14 @@
-==18488== Memcheck, a memory error detector
-==18488== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
-==18488== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
-==18488== Command: ./bin/execute_script script06
-==18488== 
+==21709== Memcheck, a memory error detector
+==21709== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==21709== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==21709== Command: ./bin/execute_script script06
+==21709== 
 2 6 33 -22 -36 63 -65 53 -6 123 47 -127 -142 52
-==18488== 
-==18488== HEAP SUMMARY:
-==18488==     in use at exit: 0 bytes in 0 blocks
-==18488==   total heap usage: 9 allocs, 9 frees, 9,056 bytes allocated
-==18488== 
-==18488== All heap blocks were freed -- no leaks are possible
-==18488== 
-==18488== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==21709== 
+==21709== HEAP SUMMARY:
+==21709==     in use at exit: 0 bytes in 0 blocks
+==21709==   total heap usage: 9 allocs, 9 frees, 9,056 bytes allocated
+==21709== 
+==21709== All heap blocks were freed -- no leaks are possible
+==21709== 
+==21709== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

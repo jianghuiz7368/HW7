@@ -1,13 +1,13 @@
-==19228== Memcheck, a memory error detector
-==19228== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
-==19228== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
-==19228== Command: ./bin/student_infix06
-==19228== 
-==19228== 
-==19228== HEAP SUMMARY:
-==19228==     in use at exit: 0 bytes in 0 blocks
-==19228==   total heap usage: 1 allocs, 1 frees, 16 bytes allocated
-==19228== 
-==19228== All heap blocks were freed -- no leaks are possible
-==19228== 
-==19228== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==22531== Memcheck, a memory error detector
+==22531== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==22531== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==22531== Command: ./bin/student_infix06
+==22531== 
+==22531== 
+==22531== HEAP SUMMARY:
+==22531==     in use at exit: 0 bytes in 0 blocks
+==22531==   total heap usage: 1 allocs, 1 frees, 16 bytes allocated
+==22531== 
+==22531== All heap blocks were freed -- no leaks are possible
+==22531== 
+==22531== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

@@ -1,13 +1,13 @@
-==18532== Memcheck, a memory error detector
-==18532== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
-==18532== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
-==18532== Command: ./bin/free_bst02
-==18532== 
-==18532== 
-==18532== HEAP SUMMARY:
-==18532==     in use at exit: 0 bytes in 0 blocks
-==18532==   total heap usage: 12 allocs, 12 frees, 216 bytes allocated
-==18532== 
-==18532== All heap blocks were freed -- no leaks are possible
-==18532== 
-==18532== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==21746== Memcheck, a memory error detector
+==21746== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==21746== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==21746== Command: ./bin/free_bst02
+==21746== 
+==21746== 
+==21746== HEAP SUMMARY:
+==21746==     in use at exit: 0 bytes in 0 blocks
+==21746==   total heap usage: 12 allocs, 12 frees, 216 bytes allocated
+==21746== 
+==21746== All heap blocks were freed -- no leaks are possible
+==21746== 
+==21746== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

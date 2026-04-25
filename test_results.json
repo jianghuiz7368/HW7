@@ -38,17 +38,12 @@
           "status": "PASSED"
         },
         {
-          "name": "student_trans03",
-          "assertions": 2,
-          "status": "PASSED"
-        },
-        {
           "name": "student_trans04",
           "assertions": 2,
           "status": "PASSED"
         },
         {
-          "name": "student_trans01",
+          "name": "student_trans03",
           "assertions": 2,
           "status": "PASSED"
         },
@@ -58,17 +53,22 @@
           "status": "PASSED"
         },
         {
+          "name": "student_trans01",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
           "name": "student_mult10",
           "assertions": 2,
           "status": "PASSED"
         },
         {
-          "name": "student_mult08",
+          "name": "student_mult09",
           "assertions": 2,
           "status": "PASSED"
         },
         {
-          "name": "student_mult09",
+          "name": "student_mult08",
           "assertions": 2,
           "status": "PASSED"
         },
@@ -313,17 +313,17 @@
           "status": "PASSED"
         },
         {
+          "name": "student_exec07",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
           "name": "student_exec09",
           "assertions": 2,
           "status": "PASSED"
         },
         {
           "name": "student_exec06",
-          "assertions": 2,
-          "status": "PASSED"
-        },
-        {
-          "name": "student_exec07",
           "assertions": 2,
           "status": "PASSED"
         },
@@ -338,12 +338,12 @@
           "status": "PASSED"
         },
         {
-          "name": "student_exec02",
+          "name": "student_exec03",
           "assertions": 2,
           "status": "PASSED"
         },
         {
-          "name": "student_exec03",
+          "name": "student_exec02",
           "assertions": 2,
           "status": "PASSED"
         },
@@ -458,12 +458,12 @@
           "status": "PASSED"
         },
         {
-          "name": "student_add08",
+          "name": "student_add07",
           "assertions": 2,
           "status": "PASSED"
         },
         {
-          "name": "student_add07",
+          "name": "student_add08",
           "assertions": 2,
           "status": "PASSED"
         },
@@ -527,12 +527,12 @@
           "status": "PASSED"
         },
         {
-          "name": "add01",
+          "name": "add02",
           "assertions": 1,
           "status": "PASSED"
         },
         {
-          "name": "add02",
+          "name": "add01",
           "assertions": 1,
           "status": "PASSED"
         }
@@ -561,12 +561,12 @@
           "status": "PASSED"
         },
         {
-          "name": "mult01",
+          "name": "add02",
           "assertions": 3,
           "status": "PASSED"
         },
         {
-          "name": "add02",
+          "name": "mult01",
           "assertions": 3,
           "status": "PASSED"
         },
@@ -850,12 +850,12 @@
           "status": "PASSED"
         },
         {
-          "name": "script11",
+          "name": "script12",
           "assertions": 1,
           "status": "PASSED"
         },
         {
-          "name": "script12",
+          "name": "script11",
           "assertions": 1,
           "status": "PASSED"
         },
@@ -904,17 +904,17 @@
       "skipped": 0,
       "tests": [
         {
-          "name": "expr02",
-          "assertions": 3,
-          "status": "PASSED"
-        },
-        {
           "name": "expr03",
           "assertions": 3,
           "status": "PASSED"
         },
         {
           "name": "expr01",
+          "assertions": 3,
+          "status": "PASSED"
+        },
+        {
+          "name": "expr02",
           "assertions": 3,
           "status": "PASSED"
         }
