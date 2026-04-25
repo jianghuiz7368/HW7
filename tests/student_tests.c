@@ -201,7 +201,7 @@ Test(student_tests, student_insert10, .description="Insert 10 nodes check inorde
     expect_no_valgrind_errors(run_with_valgrind("student_insert10"));
 }
 
-/*find_bst_sf — 10 tests (valgrind-based) */
+/*find_bst_sf  */
 
 Test(student_tests, student_find01, .description="Find in empty BST returns NULL") {
     expect_no_valgrind_errors(run_with_valgrind("student_find01"));
@@ -285,7 +285,7 @@ Test(student_tests, student_free10, .description="Free BST with matrices of diff
     expect_no_valgrind_errors(run_with_valgrind("student_free10"));
 }
 
-/* create_matrix_sf — 10 tests*/
+/* create_matrix_sf */
 
 Test(student_tests, student_create01, .description="Create 1x1 matrix") {
     run_script_without_valgrind("student_create01");
@@ -465,7 +465,6 @@ Test(student_tests, student_exec07, .description="Script: mixed add and multiply
     run_script_without_valgrind("student_exec07");
     expect_outfile_matches("student_exec07");
 }
-
 
 
 Test(student_tests, student_exec09, .description="Script: expression with parentheses") {
