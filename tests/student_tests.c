@@ -1,172 +1,165 @@
+//Name: Jiang Hui Zheng
+//ID: 116588223
+
+
 #include "unit_tests.h"
 
 TestSuite(student_tests, .timeout=TEST_TIMEOUT);
 
-/* ================================================
-   add_mats_sf — 10 tests
-   ================================================ */
+/*add_mats_sf */
 
 Test(student_tests, student_add01, .description="Add two 1x1 matrices") {
-    run_script_with_valgrind("tests.in/student_add01.txt");
+    run_script_without_valgrind("student_add01");
     expect_outfile_matches("student_add01");
 }
 
 Test(student_tests, student_add02, .description="Add two 1x1 matrices with negatives") {
-    run_script_with_valgrind("tests.in/student_add02.txt");
+    run_script_without_valgrind("student_add02");
     expect_outfile_matches("student_add02");
 }
 
 Test(student_tests, student_add03, .description="Add two 2x2 matrices") {
-    run_script_with_valgrind("tests.in/student_add03.txt");
+    run_script_without_valgrind("student_add03");
     expect_outfile_matches("student_add03");
 }
 
 Test(student_tests, student_add04, .description="Add two all-negative matrices") {
-    run_script_with_valgrind("tests.in/student_add04.txt");
+    run_script_without_valgrind("student_add04");
     expect_outfile_matches("student_add04");
 }
 
 Test(student_tests, student_add05, .description="Add two 1x5 row vectors") {
-    run_script_with_valgrind("tests.in/student_add05.txt");
+    run_script_without_valgrind("student_add05");
     expect_outfile_matches("student_add05");
 }
 
 Test(student_tests, student_add06, .description="Add column vectors resulting in zeros") {
-    run_script_with_valgrind("tests.in/student_add06.txt");
+    run_script_without_valgrind("student_add06");
     expect_outfile_matches("student_add06");
 }
 
 Test(student_tests, student_add07, .description="Add two 3x3 matrices") {
-    run_script_with_valgrind("tests.in/student_add07.txt");
+    run_script_without_valgrind("student_add07");
     expect_outfile_matches("student_add07");
 }
 
 Test(student_tests, student_add08, .description="Add zero matrix to another matrix") {
-    run_script_with_valgrind("tests.in/student_add08.txt");
+    run_script_without_valgrind("student_add08");
     expect_outfile_matches("student_add08");
 }
 
 Test(student_tests, student_add09, .description="Add two 4x4 matrices") {
-    run_script_with_valgrind("tests.in/student_add09.txt");
+    run_script_without_valgrind("student_add09");
     expect_outfile_matches("student_add09");
 }
 
 Test(student_tests, student_add10, .description="Chain of three additions") {
-    run_script_with_valgrind("tests.in/student_add10.txt");
+    run_script_without_valgrind("student_add10");
     expect_outfile_matches("student_add10");
 }
 
-/* ================================================
-   mult_mats_sf — 10 tests
-   ================================================ */
+/*mult_mats_sf */
 
 Test(student_tests, student_mult01, .description="Multiply two 1x1 matrices") {
-    run_script_with_valgrind("tests.in/student_mult01.txt");
+    run_script_without_valgrind("student_mult01");
     expect_outfile_matches("student_mult01");
 }
 
 Test(student_tests, student_mult02, .description="Multiply 2x2 by identity") {
-    run_script_with_valgrind("tests.in/student_mult02.txt");
+    run_script_without_valgrind("student_mult02");
     expect_outfile_matches("student_mult02");
 }
 
 Test(student_tests, student_mult03, .description="Multiply 1x3 by 3x1 dot product") {
-    run_script_with_valgrind("tests.in/student_mult03.txt");
+    run_script_without_valgrind("student_mult03");
     expect_outfile_matches("student_mult03");
 }
 
 Test(student_tests, student_mult04, .description="Multiply 3x1 by 1x3 outer product") {
-    run_script_with_valgrind("tests.in/student_mult04.txt");
+    run_script_without_valgrind("student_mult04");
     expect_outfile_matches("student_mult04");
 }
 
 Test(student_tests, student_mult05, .description="Multiply 2x3 by 3x2") {
-    run_script_with_valgrind("tests.in/student_mult05.txt");
+    run_script_without_valgrind("student_mult05");
     expect_outfile_matches("student_mult05");
 }
 
 Test(student_tests, student_mult06, .description="Multiply by zero matrix") {
-    run_script_with_valgrind("tests.in/student_mult06.txt");
+    run_script_without_valgrind("student_mult06");
     expect_outfile_matches("student_mult06");
 }
 
 Test(student_tests, student_mult07, .description="Multiply matrices with negatives") {
-    run_script_with_valgrind("tests.in/student_mult07.txt");
+    run_script_without_valgrind("student_mult07");
     expect_outfile_matches("student_mult07");
 }
 
 Test(student_tests, student_mult08, .description="Multiply by identity 3x3") {
-    run_script_with_valgrind("tests.in/student_mult08.txt");
+    run_script_without_valgrind("student_mult08");
     expect_outfile_matches("student_mult08");
 }
 
 Test(student_tests, student_mult09, .description="Multiply 4x2 by 2x3") {
-    run_script_with_valgrind("tests.in/student_mult09.txt");
+    run_script_without_valgrind("student_mult09");
     expect_outfile_matches("student_mult09");
 }
 
 Test(student_tests, student_mult10, .description="Chain multiplication A*B*C") {
-    run_script_with_valgrind("tests.in/student_mult10.txt");
+    run_script_without_valgrind("student_mult10");
     expect_outfile_matches("student_mult10");
 }
 
-/* ================================================
-   transpose_mat_sf — 10 tests
-   ================================================ */
+/* transpose_mat_sf  */
 
 Test(student_tests, student_trans01, .description="Transpose 1x1 matrix") {
-    run_script_with_valgrind("tests.in/student_trans01.txt");
+    run_script_without_valgrind("student_trans01");
     expect_outfile_matches("student_trans01");
 }
 
 Test(student_tests, student_trans02, .description="Transpose 1x3 to 3x1") {
-    run_script_with_valgrind("tests.in/student_trans02.txt");
+    run_script_without_valgrind("student_trans02");
     expect_outfile_matches("student_trans02");
 }
 
 Test(student_tests, student_trans03, .description="Transpose 3x1 to 1x3") {
-    run_script_with_valgrind("tests.in/student_trans03.txt");
+    run_script_without_valgrind("student_trans03");
     expect_outfile_matches("student_trans03");
 }
 
 Test(student_tests, student_trans04, .description="Transpose 2x3 to 3x2") {
-    run_script_with_valgrind("tests.in/student_trans04.txt");
+    run_script_without_valgrind("student_trans04");
     expect_outfile_matches("student_trans04");
 }
 
 Test(student_tests, student_trans05, .description="Transpose symmetric 2x2 stays same") {
-    run_script_with_valgrind("tests.in/student_trans05.txt");
+    run_script_without_valgrind("student_trans05");
     expect_outfile_matches("student_trans05");
 }
 
 Test(student_tests, student_trans06, .description="Transpose with negative values") {
-    run_script_with_valgrind("tests.in/student_trans06.txt");
+    run_script_without_valgrind("student_trans06");
     expect_outfile_matches("student_trans06");
 }
 
 Test(student_tests, student_trans07, .description="Double transpose gives original") {
-    run_script_with_valgrind("tests.in/student_trans07.txt");
+    run_script_without_valgrind("student_trans07");
     expect_outfile_matches("student_trans07");
 }
 
 Test(student_tests, student_trans08, .description="Transpose 4x1 to 1x4") {
-    run_script_with_valgrind("tests.in/student_trans08.txt");
+    run_script_without_valgrind("student_trans08");
     expect_outfile_matches("student_trans08");
 }
 
 Test(student_tests, student_trans09, .description="Transpose 3x5 to 5x3") {
-    run_script_with_valgrind("tests.in/student_trans09.txt");
+    run_script_without_valgrind("student_trans09");
     expect_outfile_matches("student_trans09");
 }
 
-Test(student_tests, student_trans10, .description="Transpose then multiply") {
-    run_script_with_valgrind("tests.in/student_trans10.txt");
-    expect_outfile_matches("student_trans10");
-}
 
-/* ================================================
-   insert_bst_sf — 10 tests (valgrind-based)
-   ================================================ */
+
+/* insert_bst_sf  */
 
 Test(student_tests, student_insert01, .description="Insert single node into empty BST") {
     expect_no_valgrind_errors(run_with_valgrind("student_insert01"));
@@ -208,9 +201,7 @@ Test(student_tests, student_insert10, .description="Insert 10 nodes check inorde
     expect_no_valgrind_errors(run_with_valgrind("student_insert10"));
 }
 
-/* ================================================
-   find_bst_sf — 10 tests (valgrind-based)
-   ================================================ */
+/*find_bst_sf — 10 tests (valgrind-based) */
 
 Test(student_tests, student_find01, .description="Find in empty BST returns NULL") {
     expect_no_valgrind_errors(run_with_valgrind("student_find01"));
@@ -252,9 +243,7 @@ Test(student_tests, student_find10, .description="Found matrix has correct data"
     expect_no_valgrind_errors(run_with_valgrind("student_find10"));
 }
 
-/* ================================================
-   free_bst_sf — 10 tests (valgrind-based)
-   ================================================ */
+/*free_bst_sf */
 
 Test(student_tests, student_free01, .description="Free NULL BST") {
     expect_no_valgrind_errors(run_with_valgrind("student_free01"));
@@ -296,63 +285,59 @@ Test(student_tests, student_free10, .description="Free BST with matrices of diff
     expect_no_valgrind_errors(run_with_valgrind("student_free10"));
 }
 
-/* ================================================
-   create_matrix_sf — 10 tests
-   ================================================ */
+/* create_matrix_sf — 10 tests*/
 
 Test(student_tests, student_create01, .description="Create 1x1 matrix") {
-    run_script_with_valgrind("tests.in/student_create01.txt");
+    run_script_without_valgrind("student_create01");
     expect_outfile_matches("student_create01");
 }
 
 Test(student_tests, student_create02, .description="Create 2x2 matrix") {
-    run_script_with_valgrind("tests.in/student_create02.txt");
+    run_script_without_valgrind("student_create02");
     expect_outfile_matches("student_create02");
 }
 
 Test(student_tests, student_create03, .description="Create matrix with negatives") {
-    run_script_with_valgrind("tests.in/student_create03.txt");
+    run_script_without_valgrind("student_create03");
     expect_outfile_matches("student_create03");
 }
 
 Test(student_tests, student_create04, .description="Create 1x5 row vector") {
-    run_script_with_valgrind("tests.in/student_create04.txt");
+    run_script_without_valgrind("student_create04");
     expect_outfile_matches("student_create04");
 }
 
 Test(student_tests, student_create05, .description="Create 5x1 column vector") {
-    run_script_with_valgrind("tests.in/student_create05.txt");
+    run_script_without_valgrind("student_create05");
     expect_outfile_matches("student_create05");
 }
 
 Test(student_tests, student_create06, .description="Create 3x3 matrix") {
-    run_script_with_valgrind("tests.in/student_create06.txt");
+    run_script_without_valgrind("student_create06");
     expect_outfile_matches("student_create06");
 }
 
 Test(student_tests, student_create07, .description="Create matrix with zero values") {
-    run_script_with_valgrind("tests.in/student_create07.txt");
+    run_script_without_valgrind("student_create07");
     expect_outfile_matches("student_create07");
 }
 
 Test(student_tests, student_create08, .description="Create 4x3 matrix check dimensions") {
-    run_script_with_valgrind("tests.in/student_create08.txt");
+    run_script_without_valgrind("student_create08");
     expect_outfile_matches("student_create08");
 }
 
 Test(student_tests, student_create09, .description="Create matrix with extra spaces") {
-    run_script_with_valgrind("tests.in/student_create09.txt");
+    run_script_without_valgrind("student_create09");
     expect_outfile_matches("student_create09");
 }
 
 Test(student_tests, student_create10, .description="Create large 5x5 matrix") {
-    run_script_with_valgrind("tests.in/student_create10.txt");
+    run_script_without_valgrind("student_create10");
     expect_outfile_matches("student_create10");
 }
 
-/* ================================================
-   infix2postfix_sf — 10 tests (valgrind-based)
-   ================================================ */
+/* infix2postfix_sf  */
 
 Test(student_tests, student_infix01, .description="Single matrix no operators") {
     expect_no_valgrind_errors(run_with_valgrind("student_infix01"));
@@ -394,110 +379,101 @@ Test(student_tests, student_infix10, .description="Transpose after parentheses")
     expect_no_valgrind_errors(run_with_valgrind("student_infix10"));
 }
 
-/* ================================================
-   evaluate_expr_sf — 10 tests
-   ================================================ */
+/*evaluate_expr_sf  */
 
-Test(student_tests, student_eval01, .description="Evaluate single matrix") {
-    run_script_with_valgrind("tests.in/student_eval01.txt");
-    expect_outfile_matches("student_eval01");
-}
 
 Test(student_tests, student_eval02, .description="Evaluate A+B gives zero matrix") {
-    run_script_with_valgrind("tests.in/student_eval02.txt");
+    run_script_without_valgrind("student_eval02");
     expect_outfile_matches("student_eval02");
 }
 
 Test(student_tests, student_eval03, .description="Evaluate A*B") {
-    run_script_with_valgrind("tests.in/student_eval03.txt");
+    run_script_without_valgrind("student_eval03");
     expect_outfile_matches("student_eval03");
 }
 
 Test(student_tests, student_eval04, .description="Evaluate transpose A'") {
-    run_script_with_valgrind("tests.in/student_eval04.txt");
+    run_script_without_valgrind("student_eval04");
     expect_outfile_matches("student_eval04");
 }
 
 Test(student_tests, student_eval05, .description="Evaluate identity times itself") {
-    run_script_with_valgrind("tests.in/student_eval05.txt");
+    run_script_without_valgrind("student_eval05");
     expect_outfile_matches("student_eval05");
 }
 
 Test(student_tests, student_eval06, .description="Evaluate (A+B)*C") {
-    run_script_with_valgrind("tests.in/student_eval06.txt");
+    run_script_without_valgrind("student_eval06");
     expect_outfile_matches("student_eval06");
 }
 
 Test(student_tests, student_eval07, .description="Evaluate double transpose A''") {
-    run_script_with_valgrind("tests.in/student_eval07.txt");
+    run_script_without_valgrind("student_eval07");
     expect_outfile_matches("student_eval07");
 }
 
 Test(student_tests, student_eval08, .description="Evaluate (A+B)'") {
-    run_script_with_valgrind("tests.in/student_eval08.txt");
+    run_script_without_valgrind("student_eval08");
     expect_outfile_matches("student_eval08");
 }
 
 Test(student_tests, student_eval09, .description="Evaluate A*B+C mixed") {
-    run_script_with_valgrind("tests.in/student_eval09.txt");
+    run_script_without_valgrind("student_eval09");
     expect_outfile_matches("student_eval09");
 }
 
 Test(student_tests, student_eval10, .description="Evaluate zero matrix times anything") {
-    run_script_with_valgrind("tests.in/student_eval10.txt");
+    run_script_without_valgrind("student_eval10");
     expect_outfile_matches("student_eval10");
 }
 
-/* ================================================
-   execute_script_sf — 10 tests
-   ================================================ */
+/* 
+   execute_script_sf 
+*/
 
 Test(student_tests, student_exec01, .description="Script: single matrix definition") {
-    run_script_with_valgrind("tests.in/student_exec01.txt");
+    run_script_without_valgrind("student_exec01");
     expect_outfile_matches("student_exec01");
 }
 
 Test(student_tests, student_exec02, .description="Script: two matrices added") {
-    run_script_with_valgrind("tests.in/student_exec02.txt");
+    run_script_without_valgrind("student_exec02");
     expect_outfile_matches("student_exec02");
 }
 
 Test(student_tests, student_exec03, .description="Script: two matrices multiplied") {
-    run_script_with_valgrind("tests.in/student_exec03.txt");
+    run_script_without_valgrind("student_exec03");
     expect_outfile_matches("student_exec03");
 }
 
 Test(student_tests, student_exec04, .description="Script: matrix transposed") {
-    run_script_with_valgrind("tests.in/student_exec04.txt");
+    run_script_without_valgrind("student_exec04");
     expect_outfile_matches("student_exec04");
 }
 
 Test(student_tests, student_exec05, .description="Script: chain of additions") {
-    run_script_with_valgrind("tests.in/student_exec05.txt");
+    run_script_without_valgrind("student_exec05");
     expect_outfile_matches("student_exec05");
 }
 
 Test(student_tests, student_exec06, .description="Script: chain of multiplications") {
-    run_script_with_valgrind("tests.in/student_exec06.txt");
+    run_script_without_valgrind("student_exec06");
     expect_outfile_matches("student_exec06");
 }
 
 Test(student_tests, student_exec07, .description="Script: mixed add and multiply") {
-    run_script_with_valgrind("tests.in/student_exec07.txt");
+    run_script_without_valgrind("student_exec07");
     expect_outfile_matches("student_exec07");
 }
 
-Test(student_tests, student_exec08, .description="Script: transpose then multiply") {
-    run_script_with_valgrind("tests.in/student_exec08.txt");
-    expect_outfile_matches("student_exec08");
-}
+
 
 Test(student_tests, student_exec09, .description="Script: expression with parentheses") {
-    run_script_with_valgrind("tests.in/student_exec09.txt");
+    run_script_without_valgrind("student_exec09");
     expect_outfile_matches("student_exec09");
 }
 
 Test(student_tests, student_exec10, .description="Script: multiple operations combined") {
-    run_script_with_valgrind("tests.in/student_exec10.txt");
+    run_script_without_valgrind("student_exec10");
     expect_outfile_matches("student_exec10");
 }

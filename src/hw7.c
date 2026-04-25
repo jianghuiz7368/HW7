@@ -1,6 +1,12 @@
+//Name: Jiang Hui Zheng
+//ID: 116588223
+
+
 #include "hw7.h"
 
 bst_sf* insert_bst_sf(matrix_sf *mat, bst_sf *root) {
+
+
     //spot found
     if(root == NULL){
         bst_sf *new_node = malloc(sizeof(bst_sf));
@@ -25,6 +31,7 @@ bst_sf* insert_bst_sf(matrix_sf *mat, bst_sf *root) {
 }
 
 matrix_sf* find_bst_sf(char name, bst_sf *root) {
+
     if(root == NULL)
         return NULL;
     if(name == root->mat->name)
@@ -38,6 +45,7 @@ matrix_sf* find_bst_sf(char name, bst_sf *root) {
 }
 
 void free_bst_sf(bst_sf *root) {
+
     if(root == NULL) return;
 
     free_bst_sf(root->left_child);
@@ -49,12 +57,7 @@ void free_bst_sf(bst_sf *root) {
 
 matrix_sf* add_mats_sf(const matrix_sf *mat1, const matrix_sf *mat2) {
     
-    // if(mat1 == NULL || mat2 == NULL){
-    //     return NULL;
-    // }
-    // if (mat1 -> num_rows != mat2->num_rows || mat1 -> num_cols != mat2 ->num_cols) {
-    //     return NULL;
-    // }
+  
     unsigned int num_elements = mat1->num_rows * mat1->num_cols;
     size_t total_size = sizeof(matrix_sf) + (num_elements*sizeof(int));
 
@@ -73,6 +76,8 @@ matrix_sf* add_mats_sf(const matrix_sf *mat1, const matrix_sf *mat2) {
 
 
 matrix_sf* mult_mats_sf(const matrix_sf *mat1, const matrix_sf *mat2) {
+
+
     unsigned int rows1 = mat1->num_rows;
     unsigned int cols1= mat1->num_cols;
     unsigned int cols2 = mat2->num_cols;
@@ -101,6 +106,8 @@ matrix_sf* mult_mats_sf(const matrix_sf *mat1, const matrix_sf *mat2) {
 }
 
 matrix_sf* transpose_mat_sf(const matrix_sf *mat) {
+
+
     if(mat == NULL) return NULL;
 
     unsigned int rows = mat->num_rows;
@@ -125,6 +132,8 @@ matrix_sf* transpose_mat_sf(const matrix_sf *mat) {
 }
 
 matrix_sf* create_matrix_sf(char name, const char *expr) {
+
+
     unsigned int num_rows, num_cols;
     sscanf(expr, "%u %u", &num_rows, &num_cols);
 
@@ -157,6 +166,7 @@ matrix_sf* create_matrix_sf(char name, const char *expr) {
 }
 
 char* infix2postfix_sf(char *infix) {
+
     if(infix == NULL) return NULL;
     int length = strlen(infix);
     char *output = malloc(length * 2 + 2);
@@ -270,6 +280,7 @@ matrix_sf* evaluate_expr_sf(char name, char *expr, bst_sf *root) {
 }
 
 matrix_sf *execute_script_sf(char *filename) {
+    
     FILE *file = fopen(filename, "r");
     if(file == NULL) return NULL;
 
@@ -279,7 +290,7 @@ matrix_sf *execute_script_sf(char *filename) {
     bst_sf *root = NULL;
     matrix_sf *last = NULL;
 
-    // First pass: count lines
+    // count lines
     int total_lines = 0;
     while(getline(&line, &max_line_size, file) != -1) {
         total_lines++;
@@ -288,7 +299,7 @@ matrix_sf *execute_script_sf(char *filename) {
     line = NULL;
     fseek(file, 0, SEEK_SET);
 
-    // Second pass: process lines
+    // process lines
     int current_line = 0;
     while(getline(&line, &max_line_size, file) != -1) {
         current_line++;
@@ -303,7 +314,7 @@ matrix_sf *execute_script_sf(char *filename) {
             last = evaluate_expr_sf(name, expr, root);
         }
 
-        // Insert into BST unless it's the last line (which we return)
+        
         if(current_line < total_lines) {
             root = insert_bst_sf(last, root);
         }
@@ -315,6 +326,8 @@ matrix_sf *execute_script_sf(char *filename) {
 
     return last;
 }
+
+
 // This is a utility function used during testing. Feel free to adapt the code to implement some of
 // the assignment. Feel equally free to ignore it.
 matrix_sf *copy_matrix(unsigned int num_rows, unsigned int num_cols, int values[]) {

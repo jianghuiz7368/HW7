@@ -1,0 +1,13 @@
+==19333== Memcheck, a memory error detector
+==19333== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==19333== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==19333== Command: ./bin/student_insert04
+==19333== 
+==19333== 
+==19333== HEAP SUMMARY:
+==19333==     in use at exit: 0 bytes in 0 blocks
+==19333==   total heap usage: 6 allocs, 6 frees, 108 bytes allocated
+==19333== 
+==19333== All heap blocks were freed -- no leaks are possible
+==19333== 
+==19333== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

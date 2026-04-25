@@ -1,0 +1,13 @@
+==19128== Memcheck, a memory error detector
+==19128== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==19128== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==19128== Command: ./bin/student_free05
+==19128== 
+==19128== 
+==19128== HEAP SUMMARY:
+==19128==     in use at exit: 0 bytes in 0 blocks
+==19128==   total heap usage: 10 allocs, 10 frees, 180 bytes allocated
+==19128== 
+==19128== All heap blocks were freed -- no leaks are possible
+==19128== 
+==19128== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

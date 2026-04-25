@@ -1,10 +1,504 @@
 {
   "id": "Criterion v2.4.1",
-  "passed": 70,
+  "passed": 167,
   "failed": 0,
   "errored": 0,
   "skipped": 0,
   "test_suites": [
+    {
+      "name": "student_tests",
+      "passed": 97,
+      "failed": 0,
+      "errored": 0,
+      "skipped": 0,
+      "tests": [
+        {
+          "name": "student_trans09",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_trans08",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_trans07",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_trans06",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_trans05",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_trans03",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_trans04",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_trans01",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_trans02",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult10",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult08",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult09",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult07",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult06",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult05",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult04",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult03",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult02",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_mult01",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert10",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert09",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert08",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert07",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert06",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert05",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert04",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert03",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert02",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_insert01",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix10",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix09",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix08",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix07",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix06",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix05",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix04",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix03",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix02",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_infix01",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free10",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free09",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free08",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free07",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free06",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free05",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free04",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free03",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free02",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_free01",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find10",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find09",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find08",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find07",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find06",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find05",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find04",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find03",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find02",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_find01",
+          "assertions": 1,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec10",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec09",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec06",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec07",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec05",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec04",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec02",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec03",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_exec01",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval10",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval09",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval08",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval07",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval06",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval05",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval04",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval03",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_eval02",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create10",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create09",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create08",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create07",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create06",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create05",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create04",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create03",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create02",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_create01",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add10",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add09",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add08",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add07",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add06",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add05",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add04",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add03",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add02",
+          "assertions": 2,
+          "status": "PASSED"
+        },
+        {
+          "name": "student_add01",
+          "assertions": 2,
+          "status": "PASSED"
+        }
+      ]
+    },
     {
       "name": "base_operator_valgrind",
       "passed": 6,
@@ -33,12 +527,12 @@
           "status": "PASSED"
         },
         {
-          "name": "add02",
+          "name": "add01",
           "assertions": 1,
           "status": "PASSED"
         },
         {
-          "name": "add01",
+          "name": "add02",
           "assertions": 1,
           "status": "PASSED"
         }
@@ -149,12 +643,12 @@
           "status": "PASSED"
         },
         {
-          "name": "free_bst01",
+          "name": "free_bst02",
           "assertions": 1,
           "status": "PASSED"
         },
         {
-          "name": "free_bst02",
+          "name": "free_bst01",
           "assertions": 1,
           "status": "PASSED"
         }
@@ -321,12 +815,12 @@
           "status": "PASSED"
         },
         {
-          "name": "script18",
+          "name": "script19",
           "assertions": 1,
           "status": "PASSED"
         },
         {
-          "name": "script19",
+          "name": "script18",
           "assertions": 1,
           "status": "PASSED"
         },
@@ -356,12 +850,12 @@
           "status": "PASSED"
         },
         {
-          "name": "script12",
+          "name": "script11",
           "assertions": 1,
           "status": "PASSED"
         },
         {
-          "name": "script11",
+          "name": "script12",
           "assertions": 1,
           "status": "PASSED"
         },
@@ -376,12 +870,12 @@
           "status": "PASSED"
         },
         {
-          "name": "mult_mats01",
+          "name": "mult_mats02",
           "assertions": 1,
           "status": "PASSED"
         },
         {
-          "name": "mult_mats02",
+          "name": "mult_mats01",
           "assertions": 1,
           "status": "PASSED"
         },
@@ -410,12 +904,12 @@
       "skipped": 0,
       "tests": [
         {
-          "name": "expr03",
+          "name": "expr02",
           "assertions": 3,
           "status": "PASSED"
         },
         {
-          "name": "expr02",
+          "name": "expr03",
           "assertions": 3,
           "status": "PASSED"
         },
